@@ -1,1 +1,0 @@
-Smarties is wiki wiki!
