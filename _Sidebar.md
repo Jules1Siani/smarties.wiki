@@ -1,1 +1,1 @@
-# I am a right site
+I am a right site
