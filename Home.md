@@ -1,1 +1,1 @@
-# Welcome to the smarties wiki!
+Welcome to the smarties wiki!
