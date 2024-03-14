@@ -16,3 +16,10 @@ MyAwesomeProject is a revolutionary tool designed to streamline project manageme
 To install MyAwesomeProject, simply clone the repository to your local machine:
 ```bash
 git clone https://github.com/yourusername/MyAwesomeProject.git
+
+## Usage
+To use MyAwesomeProject, follow these steps:
+
+Navigate to the project directory.
+Run the myawesomeproject.py script.
+Follow the on-screen instructions to begin using the tool.
