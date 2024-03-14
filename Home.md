@@ -10,7 +10,7 @@ Welcome to the smarties wiki!
 - [Credits](#credits)
 
 ## Description
-Jules wiki page is a my first first wiki website I create in Github.
+Jules wiki page is a my first wiki website I created in Github.
 
 ## Installation
 No installation required
