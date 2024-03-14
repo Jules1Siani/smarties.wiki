@@ -15,5 +15,8 @@ Welcome to the smarties wiki!
 
 ## Usage
 
+## Contributing 
+
+## credits
 
 
