@@ -2,7 +2,7 @@ Welcome to the smarties wiki!
 
 # Project Name: MyAwesomeProject
 
-# Table of Contents
+## Table of Contents
 - [Description](#description)
 - [Installation](#installation)
 - [Usage](#usage)
