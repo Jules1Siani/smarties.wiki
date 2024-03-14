@@ -1,6 +1,6 @@
 Welcome to the smarties wiki!
 
-# Project Name: MyAwesomeProject
+# Jules wiki page
 
 ## Table of Contents
 - [Description](#description)
@@ -10,16 +10,16 @@ Welcome to the smarties wiki!
 - [Credits](#credits)
 
 ## Description
-MyAwesomeProject is a revolutionary tool designed to streamline project management tasks. It offers a comprehensive set of features tailored to meet the needs of both small and large teams.
+Jules wiki page is a my first first wiki website I create in Github.
 
 ## Installation
 No installation required
 
 ## Usage
-come back as often you like aand don't forget to share
+come back as often you like and don't forget to share
 
 ## Contributing 
-Your contribution is welcome
+Your contribution is welcome!
 
 ## credits
 © 2024 Jules, all rights reserved.
