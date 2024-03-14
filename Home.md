@@ -17,5 +17,3 @@ To install MyAwesomeProject, simply clone the repository to your local machine:
 ```bash
 git clone https://github.com/yourusername/MyAwesomeProject.git
 
-# # Usage
-
